@@ -15,6 +15,9 @@ const PORT = process.env.PORT || 3000;
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
+// serving static files like css, js, images
+app.use(express.static(path.join(__dirname, 'public')));
+
 // setting up the view engine
 app.use(expressEjsLayouts);
 app.set('views', path.join(__dirname, '/resources/views'));
