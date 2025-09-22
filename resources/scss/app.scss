@@ -1,7 +1,45 @@
-$primary: lightgray;
+@use './variables';
 
-body{
-    background: $primary;
+body {
+  font-family: "Lato", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -moz-font-smoothing: antialiased;
+  -o-font-smoothing: antialiased;
+  color: variables.$dark;
+}
+
+nav li:last-child a {
+  background: variables.$primary;
+  &:hover {
+    background: variables.$primary-hover;
+  }
+}
+
+nav li a{
+  transition: variables.$smooth;
+  &:hover {
+    color: variables.$primary;
+  }
+}
+
+section.hero {
+  background: variables.$secondary;
+}
+
+.size{
+  background: variables.$secondary;
+}
+
+.add-to-cart {
+  transition: variables.$smooth;
+  border: 2px solid variables.$primary;
+  color: variables.$primary;
+  &:hover {
+    background: variables.$primary;
+    color: variables.$pure;
+    border-color: variables.$pure;
+  }
 }
 
 .lato-light {
