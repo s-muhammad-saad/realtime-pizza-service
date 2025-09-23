@@ -42,6 +42,15 @@ section.hero {
   }
 }
 
+.btn-primary {
+  background: variables.$primary;
+  color: variables.$pure;
+  transition: variables.$smooth;
+  &:hover {
+    background: variables.$primary-hover;
+  }
+}
+
 .lato-light {
   font-family: "Lato", sans-serif;
   font-weight: 300;
